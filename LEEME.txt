@@ -1,0 +1,37 @@
+INMOBILIARIA — Práctica DAW (HTML5, CSS3, PHP, MySQL, sesiones)
+================================================================
+
+QUÉ INCLUYE
+-----------
+- Pública: catálogo sin login (index.php, piso_publico.php).
+- Clientes: registro, login, sesiones; comprador busca/compra; vendedor da de alta pisos (carpeta cliente/).
+- Admin: CRUD usuarios y pisos (carpeta admin/).
+- Estilos: css/estilo.css
+
+PUESTA EN MARCHA (XAMPP u otro)
+-------------------------------
+1) Copiar el proyecto a htdocs (o carpeta del servidor con PHP).
+
+2) Importar sql/inmobiliaria.sql en phpMyAdmin o:
+   mysql -u root -p < sql/inmobiliaria.sql
+
+3) Conexión: por defecto config/database.php usa root, sin contraseña,
+   localhost y la BD inmobiliaria. Si hace falta otro usuario, copia
+   config/database.local.EJEMPLO.php a database.local.php y edítalo.
+
+4) Abrir en el navegador, por ejemplo:
+   http://localhost/INMOBILIARIA/index.php
+
+5) La carpeta uploads/ debe ser escribible si subes fotos desde la web.
+
+USUARIOS DE PRUEBA (contraseña en todos: 123456)
+-------------------------------------------------
+- administrador@gmail.com  → panel admin
+- comprador@gmail.com     → zona comprador
+- vendedor@gmail.com      → alta de pisos
+
+DATOS EN LA BD
+--------------
+- 3 usuarios, 10 pisos (Valladolid), 5 ventas (tabla comprados).
+- Pisos 1–5 vendidos (no salen en el catálogo público; imagen sin_foto.svg).
+- Pisos 6–10 en venta con fotos en img/pisos/i6.jpg … i10.jpg.
